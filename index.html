@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chá de Bebê da Martina — Instruções</title>
+  <style>
+    :root{
+      --bg:#fbfbfd;
+      --card:#ffffff;
+      --accent:#ff8aa1;
+      --muted:#6b6b7a;
+      --glass: rgba(255,255,255,0.7);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg, #fff 0%, #f7f6fb 100%);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    header{
+      padding:40px 20px;
+      text-align:center;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(255,138,161,0.12), transparent 10%),
+        radial-gradient(circle at 90% 80%, rgba(138,197,255,0.08), transparent 10%);
+    }
+    .brand {
+      display:inline-block;
+      background:var(--card);
+      padding:14px 22px;
+      border-radius:16px;
+      box-shadow: 0 6px 18px rgba(20,16,64,0.06);
+    }
+    .brand h1{
+      margin:0;
+      font-size:20px;
+      color:var(--accent);
+      letter-spacing:0.2px;
+    }
+    .subtitle{margin-top:10px;color:var(--muted);font-size:14px}
+    main{
+      max-width:900px;
+      margin:24px auto;
+      padding:18px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:18px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:18px;
+      box-shadow: 0 8px 30px rgba(15,12,40,0.04);
+    }
+    h2{margin:0 0 8px 0;color:#222}
+    p.lead{color:var(--muted);margin-top:0;font-size:15px}
+    ul.instructions{
+      padding-left:1.1rem;
+      margin:12px 0 0 0;
+      color:#333;
+    }
+    ul.instructions li{margin:10px 0}
+    .meta{display:flex;flex-direction:column;gap:10px}
+    .meta .row{display:flex;gap:10px;align-items:center}
+    .pill{
+      background: linear-gradient(90deg, var(--glass), rgba(255,255,255,0.6));
+      padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.04);
+      font-size:14px;color:#222;
+    }
+    .rsvp{
+      display:flex;flex-direction:column;gap:10px;margin-top:12px;
+    }
+    .rsvp a.button{
+      display:inline-block;text-decoration:none;padding:10px 14px;border-radius:10px;
+      background:linear-gradient(90deg,var(--accent),#f76a8c);color:#fff;font-weight:600;
+      box-shadow: 0 8px 18px rgba(247,106,140,0.18);
+    }
+    .rsvp small{color:var(--muted)}
+    .registry{margin-top:10px;border-top:1px dashed #eee;padding-top:10px;color:var(--muted)}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;padding:24px 6px}
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr; padding:0 6px}
+      .brand h1{font-size:18px}
+      .card{padding:14px}
+    }
+    @media print {
+      body{background:white}
+      header, footer {display:none}
+      .card {box-shadow:none;border-radius:0}
+    }
+    .flower {
+      width:56px;height:56px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;
+      background:conic-gradient(from 180deg at 50% 50%, #ffdfe6, #ffeef6);
+      margin-right:12px;box-shadow:0 6px 16px rgba(255,138,161,0.08);
+    }
+    .location-link{color:#0b63d6;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div style="display:flex;align-items:center;justify-content:center">
+        <div class="flower" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <path d="M12 8a4 4 0 100 8 4 4 0 000-8z" fill="#ff8aa1"/>
+            <path d="M12 2l1.2 3.6L17 7l-3 2L15 14l-3-1-3 1 1-5-3-2 3.8-1.4L12 2z" fill="#ffd8e0"/>
+          </svg>
+        </div>
+        <div style="text-align:left">
+          <h1>Chá da Martina</h1>
+          <div class="subtitle">Instruções e detalhes — vamos celebrar!</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section class="card">
+        <h2>Detalhes do Evento</h2>
+        <p class="lead">Você está convidada(o) para o chá de bebê da Martina! Aqui estão todas as informações e instruções para que o dia seja leve e especial.</p>
+        <div class="meta">
+          <div class="row"><div class="pill">📅 <strong>Domingo, 24 de Agosto de 2025</strong> — às <strong>16h</strong></div></div>
+          <div class="row"><div class="pill">📍 Condomínio Moradas Club Canoas — Rua Profª Silvia Sieben Meotti, 84 — salão de festas 01 — Canoas — RS</div></div>
+          <div class="row"><div class="pill">☎️ (51) 98300-3210</div></div>
+        </div>
+        <h3 style="margin-top:16px">Instruções</h3>
+        <ul class="instructions">
+          <li><strong>Horário:</strong> Por favor, chegue com 10–15 minutos de antecedência.</li>
+          <li><strong>Presentes:</strong> Lista na Amazon — <a href="https://www.amazon.com.br/baby-reg/natacha-mller-outubro-2025-canoas/2TJ7X825YDYVT" target="_blank">clique aqui</a>.</li>
+          <li><strong>Dress code:</strong> Casual-chic — tons pastéis são bem-vindos.</li>
+          <li><strong>Saúde:</strong> Se estiver com sintomas gripais, avise antes para combinarmos outra forma de comemorar.</li>
+          <li><strong>Fotos:</strong> Se não quiser aparecer, avise na chegada.</li>
+        </ul>
+        <div class="registry">
+          <strong>Lista de presentes:</strong><br>
+          <a href="https://www.amazon.com.br/baby-reg/natacha-mller-outubro-2025-canoas/2TJ7X825YDYVT" target="_blank">Amazon Baby Registry</a>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>Confirmar presença (RSVP)</h2>
+        <p class="lead">Confirme até <strong>18 de Agosto de 2025</strong>.</p>
+        <div class="rsvp">
+          <a class="button" href="mailto:seuemail@example.com?subject=Confirmação Chá da Martina&body=Olá,%20confirmo%20minha%20presença%20no%20chá%20da%20Martina.%0D%0ANome:%0D%0AQuantidade%20de%20pessoas:%0D%0AObservações:">✅ Confirmar por e-mail</a>
+          <small>Ou envie mensagem no WhatsApp: <a class="location-link" href="https://wa.me/5551983003210?text=Olá,%20confirmo%20minha%20presença%20no%20chá%20da%20Martina" target="_blank">(51) 98300-3210</a></small>
+        </div>
+        <div style="margin-top:12px"><strong>Mapa:</strong><br><a class="location-link" href="https://www.google.com/maps/place/R.+Profa.+Silvia+S%C3%ADeben+Meotti+-+S%C3%A3o+Jos%C3%A9,+Canoas+-+RS,+92420-230/@-29.8793758,-51.1732349,17z/data=!4m6!3m5!1s0x95196f8ebdca4165:0x4ea2bdca3ad31dd0!8m2!3d-29.8789916!4d-51.1730652!16s%2Fg%2F11q2y6943b" target="_blank">Abrir no Google Maps</a></div>
+      </aside>
+    </div>
+    <footer class="card" style="margin-top:18px">
+      <div style="font-size:14px">Feito com carinho 💕 — personalize se precisar.</div>
+    </footer>
+  </main>
+</body>
+</html>
